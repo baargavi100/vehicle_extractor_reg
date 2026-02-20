@@ -1,0 +1,687 @@
+2026-02-19 14:45:19,661 - INFO - ============================================================
+2026-02-19 14:45:19,662 - INFO - STARTING VEHICLE DETAILS EXTRACTION (ASYNC OPTIMIZED)
+2026-02-19 14:45:19,662 - INFO - Using 50 concurrent requests
+2026-02-19 14:45:19,662 - INFO - ============================================================
+2026-02-19 14:45:22,442 - INFO - Found 138358 valid unique registration numbers in input file
+2026-02-19 14:45:22,442 - INFO - Skipped 3592 invalid/empty registration numbers
+2026-02-19 14:45:22,445 - INFO - Pending registration numbers to process: 138358
+2026-02-19 14:45:22,446 - ERROR - Authentication error: %3CINSERT%3E
+2026-02-19 14:45:22,446 - ERROR - Failed to authenticate. Exiting.
+2026-02-19 14:48:36,912 - INFO - ============================================================
+2026-02-19 14:48:36,912 - INFO - STARTING VEHICLE DETAILS EXTRACTION (ASYNC OPTIMIZED)
+2026-02-19 14:48:36,912 - INFO - Using 50 concurrent requests
+2026-02-19 14:48:36,912 - INFO - ============================================================
+2026-02-19 14:48:39,252 - INFO - Found 138358 valid unique registration numbers in input file
+2026-02-19 14:48:39,252 - INFO - Skipped 3592 invalid/empty registration numbers
+2026-02-19 14:48:39,257 - INFO - Pending registration numbers to process: 138358
+2026-02-19 14:48:40,213 - INFO - Successfully obtained new bearer token
+2026-02-19 14:48:40,213 - INFO - Authentication successful. Starting async vehicle search...
+2026-02-19 14:49:58,738 - INFO - Saved 56 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 14:49:58,739 - INFO - Progress: 500/138358 (0.4%) | Success: 500 | Failed: 0 | Rate: 6.1/sec | ETA: 376.0 min
+2026-02-19 14:51:05,015 - INFO - Saved 67 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 14:51:05,015 - INFO - Progress: 1000/138358 (0.7%) | Success: 1000 | Failed: 0 | Rate: 6.8/sec | ETA: 339.1 min
+2026-02-19 14:52:09,852 - WARNING - Could not replace C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx, saved to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details_temp.xlsx
+2026-02-19 14:52:09,852 - INFO - Progress: 1500/138358 (1.1%) | Success: 1500 | Failed: 0 | Rate: 7.0/sec | ETA: 323.8 min
+2026-02-19 14:53:15,333 - WARNING - Could not replace C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx, saved to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details_temp.xlsx
+2026-02-19 14:53:15,334 - INFO - Progress: 2000/138358 (1.4%) | Success: 2000 | Failed: 0 | Rate: 7.2/sec | ETA: 316.4 min
+2026-02-19 14:53:42,796 - INFO - Successfully obtained new bearer token
+2026-02-19 14:54:20,613 - WARNING - Could not replace C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx, saved to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details_temp.xlsx
+2026-02-19 14:54:20,613 - INFO - Progress: 2500/138358 (1.8%) | Success: 2500 | Failed: 0 | Rate: 7.3/sec | ETA: 311.3 min
+2026-02-19 14:55:28,424 - WARNING - Could not replace C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx, saved to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details_temp.xlsx
+2026-02-19 14:55:28,425 - INFO - Progress: 3000/138358 (2.2%) | Success: 3000 | Failed: 0 | Rate: 7.3/sec | ETA: 309.5 min
+2026-02-19 14:56:31,630 - INFO - Saved 793 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 14:56:31,631 - INFO - Progress: 3500/138358 (2.5%) | Success: 3500 | Failed: 0 | Rate: 7.4/sec | ETA: 304.9 min
+2026-02-19 14:57:37,642 - INFO - Saved 916 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 14:57:37,642 - INFO - Progress: 4000/138358 (2.9%) | Success: 4000 | Failed: 0 | Rate: 7.4/sec | ETA: 302.7 min
+2026-02-19 14:58:43,775 - INFO - Saved 1034 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 14:58:43,776 - INFO - Progress: 4500/138358 (3.3%) | Success: 4500 | Failed: 0 | Rate: 7.4/sec | ETA: 300.9 min
+2026-02-19 14:58:44,148 - INFO - Successfully obtained new bearer token
+2026-02-19 15:00:05,300 - INFO - Saved 1118 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:00:05,301 - INFO - Progress: 5000/138358 (3.6%) | Success: 5000 | Failed: 0 | Rate: 7.3/sec | ETA: 306.0 min
+2026-02-19 15:01:10,545 - INFO - Saved 1241 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:01:10,547 - INFO - Progress: 5500/138358 (4.0%) | Success: 5500 | Failed: 0 | Rate: 7.3/sec | ETA: 303.4 min
+2026-02-19 15:02:16,570 - INFO - Saved 1342 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:02:16,571 - INFO - Progress: 6000/138358 (4.3%) | Success: 6000 | Failed: 0 | Rate: 7.3/sec | ETA: 301.4 min
+2026-02-19 15:03:25,398 - INFO - Saved 1448 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:03:25,399 - INFO - Progress: 6500/138358 (4.7%) | Success: 6500 | Failed: 0 | Rate: 7.3/sec | ETA: 300.4 min
+2026-02-19 15:03:44,764 - INFO - Successfully obtained new bearer token
+2026-02-19 15:04:30,579 - INFO - Saved 1569 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:04:30,580 - INFO - Progress: 7000/138358 (5.1%) | Success: 7000 | Failed: 0 | Rate: 7.3/sec | ETA: 298.3 min
+2026-02-19 15:05:51,327 - INFO - Saved 1653 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:05:51,328 - INFO - Progress: 7500/138358 (5.4%) | Success: 7500 | Failed: 0 | Rate: 7.3/sec | ETA: 300.8 min
+2026-02-19 15:06:55,733 - INFO - Saved 1782 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:06:55,734 - INFO - Progress: 8000/138358 (5.8%) | Success: 8000 | Failed: 0 | Rate: 7.3/sec | ETA: 298.4 min
+2026-02-19 15:07:58,319 - INFO - Saved 1883 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:07:58,319 - INFO - Progress: 8500/138358 (6.1%) | Success: 8500 | Failed: 0 | Rate: 7.3/sec | ETA: 295.7 min
+2026-02-19 15:08:45,402 - INFO - Successfully obtained new bearer token
+2026-02-19 15:09:04,927 - INFO - Saved 1988 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:09:04,927 - INFO - Progress: 9000/138358 (6.5%) | Success: 9000 | Failed: 0 | Rate: 7.3/sec | ETA: 294.2 min
+2026-02-19 15:10:17,539 - INFO - Saved 2106 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:10:17,540 - INFO - Progress: 9500/138358 (6.9%) | Success: 9500 | Failed: 0 | Rate: 7.3/sec | ETA: 294.0 min
+2026-02-19 15:11:21,352 - INFO - Saved 2198 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:11:21,352 - INFO - Progress: 10000/138358 (7.2%) | Success: 10000 | Failed: 0 | Rate: 7.3/sec | ETA: 291.9 min
+2026-02-19 15:12:27,208 - INFO - Saved 2297 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:12:27,209 - INFO - Progress: 10500/138358 (7.6%) | Success: 10500 | Failed: 0 | Rate: 7.3/sec | ETA: 290.3 min
+2026-02-19 15:13:33,420 - INFO - Saved 2413 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:13:33,421 - INFO - Progress: 11000/138358 (8.0%) | Success: 11000 | Failed: 0 | Rate: 7.4/sec | ETA: 288.8 min
+2026-02-19 15:13:46,553 - INFO - Successfully obtained new bearer token
+2026-02-19 15:14:40,371 - INFO - Saved 2543 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:14:40,372 - INFO - Progress: 11500/138358 (8.3%) | Success: 11500 | Failed: 0 | Rate: 7.4/sec | ETA: 287.4 min
+2026-02-19 15:15:46,918 - INFO - Saved 2641 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:15:46,919 - INFO - Progress: 12000/138358 (8.7%) | Success: 12000 | Failed: 0 | Rate: 7.4/sec | ETA: 286.1 min
+2026-02-19 15:16:54,511 - INFO - Saved 2739 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:16:54,513 - INFO - Progress: 12500/138358 (9.0%) | Success: 12500 | Failed: 0 | Rate: 7.4/sec | ETA: 284.9 min
+2026-02-19 15:18:00,597 - INFO - Saved 2853 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:18:00,598 - INFO - Progress: 13000/138358 (9.4%) | Success: 13000 | Failed: 0 | Rate: 7.4/sec | ETA: 283.5 min
+2026-02-19 15:18:47,153 - INFO - Successfully obtained new bearer token
+2026-02-19 15:19:08,354 - INFO - Saved 2938 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:19:08,354 - INFO - Progress: 13500/138358 (9.8%) | Success: 13500 | Failed: 0 | Rate: 7.4/sec | ETA: 282.3 min
+2026-02-19 15:20:12,994 - INFO - Saved 3002 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:20:12,994 - INFO - Progress: 14000/138358 (10.1%) | Success: 14000 | Failed: 0 | Rate: 7.4/sec | ETA: 280.7 min
+2026-02-19 15:21:23,353 - INFO - Saved 3027 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:21:23,354 - INFO - Progress: 14500/138358 (10.5%) | Success: 14500 | Failed: 0 | Rate: 7.4/sec | ETA: 280.0 min
+2026-02-19 15:22:32,241 - INFO - Saved 3082 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:22:32,242 - INFO - Progress: 15000/138358 (10.8%) | Success: 15000 | Failed: 0 | Rate: 7.4/sec | ETA: 279.0 min
+2026-02-19 15:23:36,450 - INFO - Saved 3172 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:23:36,451 - INFO - Progress: 15500/138358 (11.2%) | Success: 15500 | Failed: 0 | Rate: 7.4/sec | ETA: 277.4 min
+2026-02-19 15:23:48,847 - INFO - Successfully obtained new bearer token
+2026-02-19 15:24:44,693 - INFO - Saved 3275 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:24:44,693 - INFO - Progress: 16000/138358 (11.6%) | Success: 16000 | Failed: 0 | Rate: 7.4/sec | ETA: 276.3 min
+2026-02-19 15:25:51,614 - INFO - Saved 3327 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:25:51,615 - INFO - Progress: 16500/138358 (11.9%) | Success: 16500 | Failed: 0 | Rate: 7.4/sec | ETA: 275.1 min
+2026-02-19 15:26:58,032 - INFO - Saved 3407 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:26:58,033 - INFO - Progress: 17000/138358 (12.3%) | Success: 17000 | Failed: 0 | Rate: 7.4/sec | ETA: 273.8 min
+2026-02-19 15:28:07,785 - INFO - Saved 3497 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:28:07,786 - INFO - Progress: 17500/138358 (12.6%) | Success: 17500 | Failed: 0 | Rate: 7.4/sec | ETA: 272.9 min
+2026-02-19 15:28:49,410 - INFO - Successfully obtained new bearer token
+2026-02-19 15:29:10,220 - INFO - Saved 3558 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:29:10,221 - INFO - Progress: 18000/138358 (13.0%) | Success: 18000 | Failed: 0 | Rate: 7.4/sec | ETA: 271.2 min
+2026-02-19 15:30:13,859 - INFO - Saved 3646 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:30:13,860 - INFO - Progress: 18500/138358 (13.4%) | Success: 18500 | Failed: 0 | Rate: 7.4/sec | ETA: 269.6 min
+2026-02-19 15:31:20,755 - INFO - Saved 3752 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:31:20,756 - INFO - Progress: 19000/138358 (13.7%) | Success: 19000 | Failed: 0 | Rate: 7.4/sec | ETA: 268.4 min
+2026-02-19 15:34:18,655 - INFO - Successfully obtained new bearer token
+2026-02-19 15:35:11,734 - INFO - Saved 3792 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:35:11,735 - INFO - Progress: 19500/138358 (14.1%) | Success: 19379 | Failed: 121 | Rate: 7.0/sec | ETA: 283.9 min
+2026-02-19 15:36:19,501 - INFO - Saved 3900 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:36:19,502 - INFO - Progress: 20000/138358 (14.5%) | Success: 19879 | Failed: 121 | Rate: 7.0/sec | ETA: 282.3 min
+2026-02-19 15:37:26,543 - INFO - Saved 3979 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:37:26,545 - INFO - Progress: 20500/138358 (14.8%) | Success: 20379 | Failed: 121 | Rate: 7.0/sec | ETA: 280.7 min
+2026-02-19 15:38:30,498 - INFO - Saved 4042 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:38:30,498 - INFO - Progress: 21000/138358 (15.2%) | Success: 20879 | Failed: 121 | Rate: 7.0/sec | ETA: 278.8 min
+2026-02-19 15:39:23,701 - INFO - Successfully obtained new bearer token
+2026-02-19 15:39:37,131 - INFO - Saved 4097 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:39:37,132 - INFO - Progress: 21500/138358 (15.5%) | Success: 21379 | Failed: 121 | Rate: 7.0/sec | ETA: 277.2 min
+2026-02-19 15:40:45,103 - INFO - Saved 4169 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:40:45,104 - INFO - Progress: 22000/138358 (15.9%) | Success: 21879 | Failed: 121 | Rate: 7.0/sec | ETA: 275.8 min
+2026-02-19 15:41:51,240 - INFO - Saved 4243 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:41:51,241 - INFO - Progress: 22500/138358 (16.3%) | Success: 22379 | Failed: 121 | Rate: 7.0/sec | ETA: 274.1 min
+2026-02-19 15:42:58,850 - INFO - Saved 4304 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:42:58,851 - INFO - Progress: 23000/138358 (16.6%) | Success: 22879 | Failed: 121 | Rate: 7.1/sec | ETA: 272.7 min
+2026-02-19 15:44:03,705 - INFO - Saved 4393 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:44:03,706 - INFO - Progress: 23500/138358 (17.0%) | Success: 23379 | Failed: 121 | Rate: 7.1/sec | ETA: 271.0 min
+2026-02-19 15:44:24,841 - INFO - Successfully obtained new bearer token
+2026-02-19 15:45:14,213 - INFO - Saved 4480 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:45:14,214 - INFO - Progress: 24000/138358 (17.3%) | Success: 23879 | Failed: 121 | Rate: 7.1/sec | ETA: 269.8 min
+2026-02-19 15:46:17,275 - INFO - Saved 4601 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:46:17,276 - INFO - Progress: 24500/138358 (17.7%) | Success: 24379 | Failed: 121 | Rate: 7.1/sec | ETA: 268.0 min
+2026-02-19 15:47:20,976 - INFO - Saved 4690 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:47:20,977 - INFO - Progress: 25000/138358 (18.1%) | Success: 24879 | Failed: 121 | Rate: 7.1/sec | ETA: 266.3 min
+2026-02-19 15:48:27,599 - INFO - Saved 4730 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:48:27,602 - INFO - Progress: 25500/138358 (18.4%) | Success: 25379 | Failed: 121 | Rate: 7.1/sec | ETA: 264.9 min
+2026-02-19 15:49:25,369 - INFO - Successfully obtained new bearer token
+2026-02-19 15:49:33,277 - INFO - Saved 4801 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:49:33,278 - INFO - Progress: 26000/138358 (18.8%) | Success: 25879 | Failed: 121 | Rate: 7.1/sec | ETA: 263.3 min
+2026-02-19 15:50:42,715 - INFO - Saved 4898 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:50:42,716 - INFO - Progress: 26500/138358 (19.2%) | Success: 26379 | Failed: 121 | Rate: 7.1/sec | ETA: 262.1 min
+2026-02-19 15:51:46,269 - INFO - Saved 4982 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:51:46,270 - INFO - Progress: 27000/138358 (19.5%) | Success: 26879 | Failed: 121 | Rate: 7.1/sec | ETA: 260.5 min
+2026-02-19 15:52:50,898 - INFO - Saved 5045 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:52:50,899 - INFO - Progress: 27500/138358 (19.9%) | Success: 27379 | Failed: 121 | Rate: 7.1/sec | ETA: 258.9 min
+2026-02-19 15:53:59,567 - INFO - Saved 5136 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:53:59,568 - INFO - Progress: 28000/138358 (20.2%) | Success: 27879 | Failed: 121 | Rate: 7.1/sec | ETA: 257.7 min
+2026-02-19 15:54:27,976 - INFO - Successfully obtained new bearer token
+2026-02-19 15:55:05,373 - INFO - Saved 5200 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:55:05,375 - INFO - Progress: 28500/138358 (20.6%) | Success: 28379 | Failed: 121 | Rate: 7.1/sec | ETA: 256.2 min
+2026-02-19 15:56:11,262 - INFO - Saved 5292 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:56:11,263 - INFO - Progress: 29000/138358 (21.0%) | Success: 28879 | Failed: 121 | Rate: 7.2/sec | ETA: 254.8 min
+2026-02-19 15:57:17,963 - INFO - Saved 5370 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:57:17,964 - INFO - Progress: 29500/138358 (21.3%) | Success: 29379 | Failed: 121 | Rate: 7.2/sec | ETA: 253.5 min
+2026-02-19 15:58:26,847 - INFO - Saved 5443 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:58:26,848 - INFO - Progress: 30000/138358 (21.7%) | Success: 29879 | Failed: 121 | Rate: 7.2/sec | ETA: 252.2 min
+2026-02-19 15:59:31,169 - INFO - Saved 5498 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 15:59:31,171 - INFO - Progress: 30500/138358 (22.0%) | Success: 30379 | Failed: 121 | Rate: 7.2/sec | ETA: 250.7 min
+2026-02-19 15:59:31,586 - INFO - Successfully obtained new bearer token
+2026-02-19 16:00:36,984 - INFO - Saved 5591 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:00:36,985 - INFO - Progress: 31000/138358 (22.4%) | Success: 30879 | Failed: 121 | Rate: 7.2/sec | ETA: 249.4 min
+2026-02-19 16:01:42,759 - INFO - Saved 5638 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:01:42,760 - INFO - Progress: 31500/138358 (22.8%) | Success: 31379 | Failed: 121 | Rate: 7.2/sec | ETA: 248.0 min
+2026-02-19 16:02:52,414 - INFO - Saved 5705 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:02:52,415 - INFO - Progress: 32000/138358 (23.1%) | Success: 31879 | Failed: 121 | Rate: 7.2/sec | ETA: 246.8 min
+2026-02-19 16:03:59,190 - INFO - Saved 5756 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:03:59,191 - INFO - Progress: 32500/138358 (23.5%) | Success: 32379 | Failed: 121 | Rate: 7.2/sec | ETA: 245.5 min
+2026-02-19 16:04:32,261 - INFO - Successfully obtained new bearer token
+2026-02-19 16:05:04,101 - INFO - Saved 5807 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:05:04,101 - INFO - Progress: 33000/138358 (23.9%) | Success: 32877 | Failed: 123 | Rate: 7.2/sec | ETA: 244.1 min
+2026-02-19 16:06:13,396 - INFO - Saved 5882 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:06:13,397 - INFO - Progress: 33500/138358 (24.2%) | Success: 33377 | Failed: 123 | Rate: 7.2/sec | ETA: 242.9 min
+2026-02-19 16:07:20,788 - INFO - Saved 5952 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:07:20,789 - INFO - Progress: 34000/138358 (24.6%) | Success: 33877 | Failed: 123 | Rate: 7.2/sec | ETA: 241.7 min
+2026-02-19 16:08:20,597 - INFO - Saved 6008 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:08:20,598 - INFO - Progress: 34500/138358 (24.9%) | Success: 34377 | Failed: 123 | Rate: 7.2/sec | ETA: 240.0 min
+2026-02-19 16:09:24,955 - INFO - Saved 6080 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:09:24,957 - INFO - Progress: 35000/138358 (25.3%) | Success: 34877 | Failed: 123 | Rate: 7.2/sec | ETA: 238.6 min
+2026-02-19 16:09:32,798 - INFO - Successfully obtained new bearer token
+2026-02-19 16:10:31,202 - INFO - Saved 6163 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:10:31,203 - INFO - Progress: 35500/138358 (25.7%) | Success: 35377 | Failed: 123 | Rate: 7.2/sec | ETA: 237.3 min
+2026-02-19 16:11:36,430 - INFO - Saved 6214 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:11:36,431 - INFO - Progress: 36000/138358 (26.0%) | Success: 35877 | Failed: 123 | Rate: 7.2/sec | ETA: 236.0 min
+2026-02-19 16:12:42,559 - INFO - Saved 6258 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:12:42,560 - INFO - Progress: 36500/138358 (26.4%) | Success: 36377 | Failed: 123 | Rate: 7.2/sec | ETA: 234.7 min
+2026-02-19 16:13:47,428 - INFO - Saved 6317 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:13:47,429 - INFO - Progress: 37000/138358 (26.7%) | Success: 36877 | Failed: 123 | Rate: 7.2/sec | ETA: 233.3 min
+2026-02-19 16:14:33,438 - INFO - Successfully obtained new bearer token
+2026-02-19 16:14:54,723 - INFO - Saved 6376 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:14:54,724 - INFO - Progress: 37500/138358 (27.1%) | Success: 37377 | Failed: 123 | Rate: 7.2/sec | ETA: 232.1 min
+2026-02-19 16:16:00,187 - INFO - Saved 6430 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:16:00,188 - INFO - Progress: 38000/138358 (27.5%) | Success: 37877 | Failed: 123 | Rate: 7.2/sec | ETA: 230.8 min
+2026-02-19 16:17:07,509 - INFO - Saved 6473 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:17:07,510 - INFO - Progress: 38500/138358 (27.8%) | Success: 38377 | Failed: 123 | Rate: 7.2/sec | ETA: 229.6 min
+2026-02-19 16:18:13,240 - INFO - Saved 6530 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:18:13,241 - INFO - Progress: 39000/138358 (28.2%) | Success: 38877 | Failed: 123 | Rate: 7.3/sec | ETA: 228.3 min
+2026-02-19 16:19:19,495 - INFO - Saved 6572 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:19:19,496 - INFO - Progress: 39500/138358 (28.5%) | Success: 39377 | Failed: 123 | Rate: 7.3/sec | ETA: 227.0 min
+2026-02-19 16:19:34,995 - INFO - Successfully obtained new bearer token
+2026-02-19 16:20:24,312 - INFO - Saved 6615 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:20:24,314 - INFO - Progress: 40000/138358 (28.9%) | Success: 39877 | Failed: 123 | Rate: 7.3/sec | ETA: 225.7 min
+2026-02-19 16:21:27,596 - INFO - Saved 6691 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:21:27,597 - INFO - Progress: 40500/138358 (29.3%) | Success: 40377 | Failed: 123 | Rate: 7.3/sec | ETA: 224.3 min
+2026-02-19 16:24:35,483 - INFO - Successfully obtained new bearer token
+2026-02-19 16:24:45,755 - INFO - Successfully obtained new bearer token
+2026-02-19 16:24:51,863 - INFO - Successfully obtained new bearer token
+2026-02-19 16:24:57,809 - INFO - Successfully obtained new bearer token
+2026-02-19 16:25:31,733 - INFO - Saved 6722 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:25:31,734 - INFO - Progress: 41000/138358 (29.6%) | Success: 40755 | Failed: 245 | Rate: 7.1/sec | ETA: 230.1 min
+2026-02-19 16:26:44,421 - INFO - Saved 6766 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:26:44,422 - INFO - Progress: 41500/138358 (30.0%) | Success: 41251 | Failed: 249 | Rate: 7.0/sec | ETA: 229.0 min
+2026-02-19 16:27:47,682 - INFO - Saved 6867 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:27:47,683 - INFO - Progress: 42000/138358 (30.4%) | Success: 41751 | Failed: 249 | Rate: 7.1/sec | ETA: 227.5 min
+2026-02-19 16:28:52,123 - INFO - Saved 6925 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:28:52,125 - INFO - Progress: 42500/138358 (30.7%) | Success: 42251 | Failed: 249 | Rate: 7.1/sec | ETA: 226.1 min
+2026-02-19 16:29:59,014 - INFO - Saved 6998 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:29:59,015 - INFO - Progress: 43000/138358 (31.1%) | Success: 42751 | Failed: 249 | Rate: 7.1/sec | ETA: 224.8 min
+2026-02-19 16:29:59,569 - INFO - Successfully obtained new bearer token
+2026-02-19 16:31:05,379 - INFO - Saved 7090 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:31:05,380 - INFO - Progress: 43500/138358 (31.4%) | Success: 43251 | Failed: 249 | Rate: 7.1/sec | ETA: 223.5 min
+2026-02-19 16:32:13,559 - INFO - Saved 7173 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:32:13,560 - INFO - Progress: 44000/138358 (31.8%) | Success: 43751 | Failed: 249 | Rate: 7.1/sec | ETA: 222.2 min
+2026-02-19 16:33:21,896 - INFO - Saved 7219 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:33:21,898 - INFO - Progress: 44500/138358 (32.2%) | Success: 44251 | Failed: 249 | Rate: 7.1/sec | ETA: 220.9 min
+2026-02-19 16:34:31,078 - INFO - Saved 7268 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:34:31,079 - INFO - Progress: 45000/138358 (32.5%) | Success: 44751 | Failed: 249 | Rate: 7.1/sec | ETA: 219.7 min
+2026-02-19 16:35:00,750 - INFO - Successfully obtained new bearer token
+2026-02-19 16:35:37,032 - INFO - Saved 7314 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:35:37,034 - INFO - Progress: 45500/138358 (32.9%) | Success: 45251 | Failed: 249 | Rate: 7.1/sec | ETA: 218.4 min
+2026-02-19 16:36:42,676 - INFO - Saved 7370 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:36:42,678 - INFO - Progress: 46000/138358 (33.2%) | Success: 45751 | Failed: 249 | Rate: 7.1/sec | ETA: 217.0 min
+2026-02-19 16:37:52,461 - INFO - Saved 7415 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:37:52,463 - INFO - Progress: 46500/138358 (33.6%) | Success: 46251 | Failed: 249 | Rate: 7.1/sec | ETA: 215.8 min
+2026-02-19 16:38:58,986 - INFO - Saved 7453 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:38:58,987 - INFO - Progress: 47000/138358 (34.0%) | Success: 46751 | Failed: 249 | Rate: 7.1/sec | ETA: 214.5 min
+2026-02-19 16:40:05,997 - INFO - Saved 7483 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:40:05,999 - INFO - Progress: 47500/138358 (34.3%) | Success: 47251 | Failed: 249 | Rate: 7.1/sec | ETA: 213.2 min
+2026-02-19 16:40:06,501 - INFO - Successfully obtained new bearer token
+2026-02-19 16:41:14,127 - INFO - Saved 7511 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:41:14,128 - INFO - Progress: 48000/138358 (34.7%) | Success: 47751 | Failed: 249 | Rate: 7.1/sec | ETA: 212.0 min
+2026-02-19 16:42:18,482 - INFO - Saved 7568 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:42:18,484 - INFO - Progress: 48500/138358 (35.1%) | Success: 48251 | Failed: 249 | Rate: 7.1/sec | ETA: 210.6 min
+2026-02-19 16:43:24,697 - INFO - Saved 7619 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:43:24,698 - INFO - Progress: 49000/138358 (35.4%) | Success: 48751 | Failed: 249 | Rate: 7.1/sec | ETA: 209.3 min
+2026-02-19 16:44:30,579 - INFO - Saved 7652 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:44:30,582 - INFO - Progress: 49500/138358 (35.8%) | Success: 49251 | Failed: 249 | Rate: 7.1/sec | ETA: 208.0 min
+2026-02-19 16:45:09,659 - INFO - Successfully obtained new bearer token
+2026-02-19 16:45:36,776 - INFO - Saved 7704 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:45:36,778 - INFO - Progress: 50000/138358 (36.1%) | Success: 49751 | Failed: 249 | Rate: 7.1/sec | ETA: 206.8 min
+2026-02-19 16:46:43,807 - INFO - Saved 7729 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:46:43,809 - INFO - Progress: 50500/138358 (36.5%) | Success: 50251 | Failed: 249 | Rate: 7.1/sec | ETA: 205.5 min
+2026-02-19 16:47:56,122 - INFO - Saved 7798 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:47:56,127 - INFO - Progress: 51000/138358 (36.9%) | Success: 50751 | Failed: 249 | Rate: 7.1/sec | ETA: 204.4 min
+2026-02-19 16:49:22,172 - INFO - Saved 7860 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:49:22,176 - INFO - Progress: 51500/138358 (37.2%) | Success: 51251 | Failed: 249 | Rate: 7.1/sec | ETA: 203.7 min
+2026-02-19 16:50:12,487 - INFO - Successfully obtained new bearer token
+2026-02-19 16:50:25,965 - INFO - Saved 7962 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:50:25,967 - INFO - Progress: 52000/138358 (37.6%) | Success: 51751 | Failed: 249 | Rate: 7.1/sec | ETA: 202.3 min
+2026-02-19 16:51:30,955 - INFO - Saved 8014 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:51:30,956 - INFO - Progress: 52500/138358 (37.9%) | Success: 52251 | Failed: 249 | Rate: 7.1/sec | ETA: 201.0 min
+2026-02-19 16:52:37,179 - INFO - Saved 8068 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:52:37,181 - INFO - Progress: 53000/138358 (38.3%) | Success: 52747 | Failed: 253 | Rate: 7.1/sec | ETA: 199.7 min
+2026-02-19 16:53:42,301 - INFO - Saved 8121 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:53:42,302 - INFO - Progress: 53500/138358 (38.7%) | Success: 53247 | Failed: 253 | Rate: 7.1/sec | ETA: 198.4 min
+2026-02-19 16:54:45,225 - INFO - Saved 8180 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:54:45,227 - INFO - Progress: 54000/138358 (39.0%) | Success: 53747 | Failed: 253 | Rate: 7.1/sec | ETA: 197.1 min
+2026-02-19 16:55:14,703 - INFO - Successfully obtained new bearer token
+2026-02-19 16:55:50,797 - INFO - Saved 8253 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:55:50,799 - INFO - Progress: 54500/138358 (39.4%) | Success: 54247 | Failed: 253 | Rate: 7.1/sec | ETA: 195.8 min
+2026-02-19 16:57:03,019 - INFO - Saved 8297 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:57:03,020 - INFO - Progress: 55000/138358 (39.8%) | Success: 54747 | Failed: 253 | Rate: 7.1/sec | ETA: 194.7 min
+2026-02-19 16:58:09,317 - INFO - Saved 8338 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:58:09,319 - INFO - Progress: 55500/138358 (40.1%) | Success: 55247 | Failed: 253 | Rate: 7.1/sec | ETA: 193.4 min
+2026-02-19 16:59:17,404 - INFO - Saved 8374 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 16:59:17,406 - INFO - Progress: 56000/138358 (40.5%) | Success: 55747 | Failed: 253 | Rate: 7.1/sec | ETA: 192.2 min
+2026-02-19 17:00:15,555 - INFO - Successfully obtained new bearer token
+2026-02-19 17:00:26,459 - INFO - Saved 8411 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:00:26,461 - INFO - Progress: 56500/138358 (40.8%) | Success: 56247 | Failed: 253 | Rate: 7.1/sec | ETA: 191.0 min
+2026-02-19 17:01:34,724 - INFO - Saved 8448 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:01:34,726 - INFO - Progress: 57000/138358 (41.2%) | Success: 56747 | Failed: 253 | Rate: 7.1/sec | ETA: 189.8 min
+2026-02-19 17:02:45,793 - INFO - Saved 8492 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:02:45,796 - INFO - Progress: 57500/138358 (41.6%) | Success: 57247 | Failed: 253 | Rate: 7.1/sec | ETA: 188.6 min
+2026-02-19 17:03:52,687 - INFO - Saved 8531 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:03:52,689 - INFO - Progress: 58000/138358 (41.9%) | Success: 57747 | Failed: 253 | Rate: 7.1/sec | ETA: 187.4 min
+2026-02-19 17:05:01,073 - INFO - Saved 8570 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:05:01,075 - INFO - Progress: 58500/138358 (42.3%) | Success: 58247 | Failed: 253 | Rate: 7.1/sec | ETA: 186.2 min
+2026-02-19 17:05:18,076 - INFO - Successfully obtained new bearer token
+2026-02-19 17:06:06,458 - INFO - Saved 8614 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:06:06,459 - INFO - Progress: 59000/138358 (42.6%) | Success: 58747 | Failed: 253 | Rate: 7.2/sec | ETA: 184.9 min
+2026-02-19 17:07:13,882 - INFO - Saved 8648 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:07:13,884 - INFO - Progress: 59500/138358 (43.0%) | Success: 59247 | Failed: 253 | Rate: 7.2/sec | ETA: 183.7 min
+2026-02-19 17:08:21,363 - INFO - Saved 8699 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:08:21,365 - INFO - Progress: 60000/138358 (43.4%) | Success: 59747 | Failed: 253 | Rate: 7.2/sec | ETA: 182.5 min
+2026-02-19 17:09:29,365 - INFO - Saved 8719 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:09:29,367 - INFO - Progress: 60500/138358 (43.7%) | Success: 60247 | Failed: 253 | Rate: 7.2/sec | ETA: 181.3 min
+2026-02-19 17:10:19,008 - INFO - Successfully obtained new bearer token
+2026-02-19 17:10:39,223 - INFO - Saved 8758 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:10:39,225 - INFO - Progress: 61000/138358 (44.1%) | Success: 60747 | Failed: 253 | Rate: 7.2/sec | ETA: 180.1 min
+2026-02-19 17:11:53,971 - INFO - Saved 8791 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:11:53,973 - INFO - Progress: 61500/138358 (44.4%) | Success: 61247 | Failed: 253 | Rate: 7.2/sec | ETA: 179.1 min
+2026-02-19 17:13:01,879 - INFO - Saved 8851 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:13:01,881 - INFO - Progress: 62000/138358 (44.8%) | Success: 61747 | Failed: 253 | Rate: 7.2/sec | ETA: 177.9 min
+2026-02-19 17:14:08,803 - INFO - Saved 8927 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:14:08,805 - INFO - Progress: 62500/138358 (45.2%) | Success: 62247 | Failed: 253 | Rate: 7.2/sec | ETA: 176.6 min
+2026-02-19 17:15:12,122 - INFO - Saved 8984 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:15:12,125 - INFO - Progress: 63000/138358 (45.5%) | Success: 62747 | Failed: 253 | Rate: 7.2/sec | ETA: 175.3 min
+2026-02-19 17:15:19,555 - INFO - Successfully obtained new bearer token
+2026-02-19 17:16:17,486 - INFO - Saved 9044 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:16:17,488 - INFO - Progress: 63500/138358 (45.9%) | Success: 63247 | Failed: 253 | Rate: 7.2/sec | ETA: 174.1 min
+2026-02-19 17:17:25,457 - INFO - Saved 9103 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:17:25,460 - INFO - Progress: 64000/138358 (46.3%) | Success: 63747 | Failed: 253 | Rate: 7.2/sec | ETA: 172.9 min
+2026-02-19 17:18:31,853 - INFO - Saved 9126 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:18:31,856 - INFO - Progress: 64500/138358 (46.6%) | Success: 64240 | Failed: 260 | Rate: 7.2/sec | ETA: 171.7 min
+2026-02-19 17:19:42,159 - INFO - Saved 9181 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:19:42,160 - INFO - Progress: 65000/138358 (47.0%) | Success: 64740 | Failed: 260 | Rate: 7.2/sec | ETA: 170.5 min
+2026-02-19 17:20:21,308 - INFO - Successfully obtained new bearer token
+2026-02-19 17:20:51,586 - INFO - Saved 9213 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:20:51,588 - INFO - Progress: 65500/138358 (47.3%) | Success: 65240 | Failed: 260 | Rate: 7.2/sec | ETA: 169.3 min
+2026-02-19 17:22:02,917 - INFO - Saved 9245 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:22:02,919 - INFO - Progress: 66000/138358 (47.7%) | Success: 65740 | Failed: 260 | Rate: 7.2/sec | ETA: 168.2 min
+2026-02-19 17:23:10,843 - INFO - Saved 9287 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:23:10,845 - INFO - Progress: 66500/138358 (48.1%) | Success: 66240 | Failed: 260 | Rate: 7.2/sec | ETA: 167.0 min
+2026-02-19 17:24:18,728 - INFO - Saved 9330 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:24:18,729 - INFO - Progress: 67000/138358 (48.4%) | Success: 66740 | Failed: 260 | Rate: 7.2/sec | ETA: 165.8 min
+2026-02-19 17:25:25,848 - INFO - Saved 9397 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:25:25,850 - INFO - Progress: 67500/138358 (48.8%) | Success: 67240 | Failed: 260 | Rate: 7.2/sec | ETA: 164.6 min
+2026-02-19 17:25:26,229 - INFO - Successfully obtained new bearer token
+2026-02-19 17:26:31,201 - INFO - Saved 9471 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:26:31,203 - INFO - Progress: 68000/138358 (49.1%) | Success: 67740 | Failed: 260 | Rate: 7.2/sec | ETA: 163.4 min
+2026-02-19 17:27:36,941 - INFO - Saved 9537 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:27:36,944 - INFO - Progress: 68500/138358 (49.5%) | Success: 68240 | Failed: 260 | Rate: 7.2/sec | ETA: 162.2 min
+2026-02-19 17:28:55,068 - INFO - Saved 9590 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:28:55,069 - INFO - Progress: 69000/138358 (49.9%) | Success: 68740 | Failed: 260 | Rate: 7.2/sec | ETA: 161.1 min
+2026-02-19 17:30:14,154 - INFO - Saved 9641 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:30:14,156 - INFO - Progress: 69500/138358 (50.2%) | Success: 69240 | Failed: 260 | Rate: 7.2/sec | ETA: 160.1 min
+2026-02-19 17:30:28,890 - INFO - Successfully obtained new bearer token
+2026-02-19 17:31:22,030 - INFO - Saved 9706 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:31:22,032 - INFO - Progress: 70000/138358 (50.6%) | Success: 69740 | Failed: 260 | Rate: 7.2/sec | ETA: 158.9 min
+2026-02-19 17:32:29,247 - INFO - Saved 9736 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:32:29,249 - INFO - Progress: 70500/138358 (51.0%) | Success: 70240 | Failed: 260 | Rate: 7.2/sec | ETA: 157.7 min
+2026-02-19 17:33:40,332 - INFO - Saved 9799 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:33:40,333 - INFO - Progress: 71000/138358 (51.3%) | Success: 70740 | Failed: 260 | Rate: 7.2/sec | ETA: 156.6 min
+2026-02-19 17:34:52,337 - INFO - Saved 9857 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:34:52,338 - INFO - Progress: 71500/138358 (51.7%) | Success: 71240 | Failed: 260 | Rate: 7.2/sec | ETA: 155.5 min
+2026-02-19 17:35:29,431 - INFO - Successfully obtained new bearer token
+2026-02-19 17:36:08,211 - INFO - Saved 9894 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:36:08,212 - INFO - Progress: 72000/138358 (52.0%) | Success: 71740 | Failed: 260 | Rate: 7.2/sec | ETA: 154.4 min
+2026-02-19 17:37:19,051 - INFO - Saved 9931 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:37:19,053 - INFO - Progress: 72500/138358 (52.4%) | Success: 72240 | Failed: 260 | Rate: 7.2/sec | ETA: 153.2 min
+2026-02-19 17:38:24,196 - INFO - Saved 9993 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:38:24,198 - INFO - Progress: 73000/138358 (52.8%) | Success: 72740 | Failed: 260 | Rate: 7.2/sec | ETA: 152.0 min
+2026-02-19 17:39:32,422 - INFO - Saved 10065 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:39:32,423 - INFO - Progress: 73500/138358 (53.1%) | Success: 73240 | Failed: 260 | Rate: 7.2/sec | ETA: 150.8 min
+2026-02-19 17:40:30,929 - INFO - Successfully obtained new bearer token
+2026-02-19 17:40:39,698 - INFO - Saved 10138 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:40:39,699 - INFO - Progress: 74000/138358 (53.5%) | Success: 73740 | Failed: 260 | Rate: 7.2/sec | ETA: 149.6 min
+2026-02-19 17:41:45,051 - INFO - Saved 10171 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:41:45,053 - INFO - Progress: 74500/138358 (53.8%) | Success: 74240 | Failed: 260 | Rate: 7.2/sec | ETA: 148.4 min
+2026-02-19 17:43:00,775 - INFO - Saved 10213 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:43:00,776 - INFO - Progress: 75000/138358 (54.2%) | Success: 74740 | Failed: 260 | Rate: 7.2/sec | ETA: 147.3 min
+2026-02-19 17:44:11,660 - INFO - Saved 10257 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:44:11,662 - INFO - Progress: 75500/138358 (54.6%) | Success: 75240 | Failed: 260 | Rate: 7.2/sec | ETA: 146.2 min
+2026-02-19 17:45:16,767 - INFO - Saved 10288 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:45:16,769 - INFO - Progress: 76000/138358 (54.9%) | Success: 75740 | Failed: 260 | Rate: 7.2/sec | ETA: 145.0 min
+2026-02-19 17:45:34,033 - INFO - Successfully obtained new bearer token
+2026-02-19 17:46:23,486 - INFO - Saved 10331 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:46:23,488 - INFO - Progress: 76500/138358 (55.3%) | Success: 76240 | Failed: 260 | Rate: 7.2/sec | ETA: 143.8 min
+2026-02-19 17:47:33,347 - INFO - Saved 10380 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:47:33,348 - INFO - Progress: 77000/138358 (55.7%) | Success: 76740 | Failed: 260 | Rate: 7.2/sec | ETA: 142.6 min
+2026-02-19 17:48:47,064 - INFO - Saved 10447 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:48:47,065 - INFO - Progress: 77500/138358 (56.0%) | Success: 77240 | Failed: 260 | Rate: 7.2/sec | ETA: 141.5 min
+2026-02-19 17:49:53,941 - INFO - Saved 10475 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:49:53,942 - INFO - Progress: 78000/138358 (56.4%) | Success: 77740 | Failed: 260 | Rate: 7.2/sec | ETA: 140.3 min
+2026-02-19 17:50:35,130 - INFO - Successfully obtained new bearer token
+2026-02-19 17:51:00,238 - INFO - Saved 10504 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:51:00,239 - INFO - Progress: 78500/138358 (56.7%) | Success: 78240 | Failed: 260 | Rate: 7.2/sec | ETA: 139.1 min
+2026-02-19 17:52:07,994 - INFO - Saved 10530 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:52:07,996 - INFO - Progress: 79000/138358 (57.1%) | Success: 78740 | Failed: 260 | Rate: 7.2/sec | ETA: 137.9 min
+2026-02-19 17:53:14,824 - INFO - Saved 10554 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:53:14,825 - INFO - Progress: 79500/138358 (57.5%) | Success: 79240 | Failed: 260 | Rate: 7.2/sec | ETA: 136.7 min
+2026-02-19 17:54:23,219 - INFO - Saved 10586 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:54:23,220 - INFO - Progress: 80000/138358 (57.8%) | Success: 79740 | Failed: 260 | Rate: 7.2/sec | ETA: 135.5 min
+2026-02-19 17:55:29,240 - INFO - Saved 10622 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:55:29,242 - INFO - Progress: 80500/138358 (58.2%) | Success: 80240 | Failed: 260 | Rate: 7.2/sec | ETA: 134.3 min
+2026-02-19 17:55:35,551 - INFO - Successfully obtained new bearer token
+2026-02-19 17:56:38,981 - INFO - Saved 10690 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:56:38,982 - INFO - Progress: 81000/138358 (58.5%) | Success: 80740 | Failed: 260 | Rate: 7.2/sec | ETA: 133.2 min
+2026-02-19 17:57:36,280 - INFO - Saved 10719 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:57:36,281 - INFO - Progress: 81500/138358 (58.9%) | Success: 81240 | Failed: 260 | Rate: 7.2/sec | ETA: 131.8 min
+2026-02-19 17:58:43,175 - INFO - Saved 10766 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:58:43,177 - INFO - Progress: 82000/138358 (59.3%) | Success: 81740 | Failed: 260 | Rate: 7.2/sec | ETA: 130.7 min
+2026-02-19 17:59:45,294 - INFO - Saved 10790 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 17:59:45,295 - INFO - Progress: 82500/138358 (59.6%) | Success: 82240 | Failed: 260 | Rate: 7.2/sec | ETA: 129.4 min
+2026-02-19 18:00:37,485 - INFO - Successfully obtained new bearer token
+2026-02-19 18:00:52,245 - INFO - Saved 10841 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 18:00:52,246 - INFO - Progress: 83000/138358 (60.0%) | Success: 82740 | Failed: 260 | Rate: 7.2/sec | ETA: 128.2 min
+2026-02-19 18:01:59,349 - INFO - Saved 10911 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 18:01:59,351 - INFO - Progress: 83500/138358 (60.4%) | Success: 83240 | Failed: 260 | Rate: 7.2/sec | ETA: 127.0 min
+2026-02-19 18:03:07,496 - INFO - Saved 10997 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 18:03:07,498 - INFO - Progress: 84000/138358 (60.7%) | Success: 83740 | Failed: 260 | Rate: 7.2/sec | ETA: 125.9 min
+2026-02-19 18:04:13,613 - INFO - Saved 11022 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 18:04:13,616 - INFO - Progress: 84500/138358 (61.1%) | Success: 84240 | Failed: 260 | Rate: 7.2/sec | ETA: 124.7 min
+2026-02-19 18:05:20,905 - INFO - Saved 11056 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 18:05:20,906 - INFO - Progress: 85000/138358 (61.4%) | Success: 84740 | Failed: 260 | Rate: 7.2/sec | ETA: 123.5 min
+2026-02-19 18:05:39,746 - INFO - Successfully obtained new bearer token
+2026-02-19 18:06:29,943 - INFO - Saved 11096 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 18:06:29,947 - INFO - Progress: 85500/138358 (61.8%) | Success: 85240 | Failed: 260 | Rate: 7.2/sec | ETA: 122.3 min
+2026-02-19 18:07:36,541 - INFO - Saved 11151 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 18:07:36,542 - INFO - Progress: 86000/138358 (62.2%) | Success: 85740 | Failed: 260 | Rate: 7.2/sec | ETA: 121.2 min
+2026-02-19 18:08:40,956 - INFO - Saved 11191 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 18:08:40,958 - INFO - Progress: 86500/138358 (62.5%) | Success: 86240 | Failed: 260 | Rate: 7.2/sec | ETA: 119.9 min
+2026-02-19 18:09:48,749 - INFO - Saved 11236 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 18:09:48,751 - INFO - Progress: 87000/138358 (62.9%) | Success: 86740 | Failed: 260 | Rate: 7.2/sec | ETA: 118.8 min
+2026-02-19 18:10:41,391 - INFO - Successfully obtained new bearer token
+2026-02-19 18:10:55,687 - INFO - Saved 11248 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 18:10:55,689 - INFO - Progress: 87500/138358 (63.2%) | Success: 87240 | Failed: 260 | Rate: 7.2/sec | ETA: 117.6 min
+2026-02-19 18:12:02,483 - INFO - Saved 11279 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 18:12:02,484 - INFO - Progress: 88000/138358 (63.6%) | Success: 87740 | Failed: 260 | Rate: 7.2/sec | ETA: 116.4 min
+2026-02-19 18:13:13,419 - INFO - Saved 11320 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 18:13:13,421 - INFO - Progress: 88500/138358 (64.0%) | Success: 88240 | Failed: 260 | Rate: 7.2/sec | ETA: 115.3 min
+2026-02-19 18:14:19,157 - INFO - Saved 11380 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 18:14:19,158 - INFO - Progress: 89000/138358 (64.3%) | Success: 88740 | Failed: 260 | Rate: 7.2/sec | ETA: 114.1 min
+2026-02-19 18:15:25,715 - INFO - Saved 11471 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 18:15:25,717 - INFO - Progress: 89500/138358 (64.7%) | Success: 89240 | Failed: 260 | Rate: 7.2/sec | ETA: 112.9 min
+2026-02-19 18:15:42,526 - INFO - Successfully obtained new bearer token
+2026-02-19 18:16:30,690 - INFO - Saved 11506 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 18:16:30,692 - INFO - Progress: 90000/138358 (65.0%) | Success: 89740 | Failed: 260 | Rate: 7.2/sec | ETA: 111.7 min
+2026-02-19 18:17:38,851 - INFO - Saved 11549 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 18:17:38,853 - INFO - Progress: 90500/138358 (65.4%) | Success: 90240 | Failed: 260 | Rate: 7.2/sec | ETA: 110.5 min
+2026-02-19 18:18:49,917 - INFO - Saved 11594 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 18:18:49,919 - INFO - Progress: 91000/138358 (65.8%) | Success: 90740 | Failed: 260 | Rate: 7.2/sec | ETA: 109.4 min
+2026-02-19 18:20:04,451 - INFO - Saved 11638 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 18:20:04,453 - INFO - Progress: 91500/138358 (66.1%) | Success: 91240 | Failed: 260 | Rate: 7.2/sec | ETA: 108.3 min
+2026-02-19 18:20:44,931 - INFO - Successfully obtained new bearer token
+2026-02-19 18:21:14,962 - INFO - Saved 11678 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 18:21:14,964 - INFO - Progress: 92000/138358 (66.5%) | Success: 91740 | Failed: 260 | Rate: 7.2/sec | ETA: 107.1 min
+2026-02-19 18:22:19,595 - INFO - Saved 11729 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 18:22:19,597 - INFO - Progress: 92500/138358 (66.9%) | Success: 92240 | Failed: 260 | Rate: 7.2/sec | ETA: 106.0 min
+2026-02-19 18:23:30,833 - INFO - Saved 11767 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 18:23:30,835 - INFO - Progress: 93000/138358 (67.2%) | Success: 92740 | Failed: 260 | Rate: 7.2/sec | ETA: 104.8 min
+2026-02-19 18:24:43,633 - INFO - Saved 11807 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 18:24:43,636 - INFO - Progress: 93500/138358 (67.6%) | Success: 93240 | Failed: 260 | Rate: 7.2/sec | ETA: 103.7 min
+2026-02-19 18:25:45,363 - INFO - Successfully obtained new bearer token
+2026-02-19 18:25:55,009 - INFO - Saved 11841 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 18:25:55,012 - INFO - Progress: 94000/138358 (67.9%) | Success: 93740 | Failed: 260 | Rate: 7.2/sec | ETA: 102.5 min
+2026-02-19 18:27:02,217 - INFO - Saved 11885 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 18:27:02,220 - INFO - Progress: 94500/138358 (68.3%) | Success: 94240 | Failed: 260 | Rate: 7.2/sec | ETA: 101.4 min
+2026-02-19 18:28:49,105 - INFO - Saved 11919 unique vehicle models to C:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-19 18:28:49,106 - INFO - Progress: 95000/138358 (68.7%) | Success: 94740 | Failed: 260 | Rate: 7.2/sec | ETA: 100.5 min
+2026-02-20 09:42:12,697 - INFO - ============================================================
+2026-02-20 09:42:12,698 - INFO - STARTING VEHICLE DETAILS EXTRACTION (ASYNC OPTIMIZED)
+2026-02-20 09:42:12,698 - INFO - Using 50 concurrent requests
+2026-02-20 09:42:12,699 - INFO - ============================================================
+2026-02-20 09:42:15,559 - INFO - Found 138358 valid unique registration numbers in input file
+2026-02-20 09:42:15,559 - INFO - Skipped 3592 invalid/empty registration numbers
+2026-02-20 09:42:16,314 - INFO - Loaded 11919 existing vehicle records
+2026-02-20 09:42:16,474 - INFO - Loaded 95000 processed registration numbers
+2026-02-20 09:42:16,475 - INFO - Resuming from previous run. Already processed: 95000 records.
+2026-02-20 09:42:16,500 - INFO - Pending registration numbers to process: 43358
+2026-02-20 09:42:20,968 - INFO - Successfully obtained new bearer token
+2026-02-20 09:42:20,968 - INFO - Authentication successful. Starting async vehicle search...
+2026-02-20 09:45:34,094 - INFO - Saved 12143 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 09:45:34,095 - INFO - Progress: 500/43358 (1.2%) | Success: 431 | Failed: 69 | Rate: 2.5/sec | ETA: 287.7 min
+2026-02-20 09:46:39,285 - INFO - Saved 12277 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 09:46:39,286 - INFO - Progress: 1000/43358 (2.3%) | Success: 931 | Failed: 69 | Rate: 3.8/sec | ETA: 188.2 min
+2026-02-20 09:47:23,300 - INFO - Successfully obtained new bearer token
+2026-02-20 09:47:45,599 - INFO - Saved 12422 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 09:47:45,600 - INFO - Progress: 1500/43358 (3.5%) | Success: 1431 | Failed: 69 | Rate: 4.5/sec | ETA: 154.8 min
+2026-02-20 09:48:56,657 - INFO - Saved 12555 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 09:48:56,658 - INFO - Progress: 2000/43358 (4.6%) | Success: 1931 | Failed: 69 | Rate: 5.0/sec | ETA: 139.2 min
+2026-02-20 09:50:06,105 - INFO - Saved 12660 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 09:50:06,107 - INFO - Progress: 2500/43358 (5.8%) | Success: 2431 | Failed: 69 | Rate: 5.3/sec | ETA: 129.0 min
+2026-02-20 09:51:13,148 - INFO - Saved 12754 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 09:51:13,150 - INFO - Progress: 3000/43358 (6.9%) | Success: 2931 | Failed: 69 | Rate: 5.6/sec | ETA: 121.2 min
+2026-02-20 09:52:19,376 - INFO - Saved 12851 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 09:52:19,378 - INFO - Progress: 3500/43358 (8.1%) | Success: 3431 | Failed: 69 | Rate: 5.8/sec | ETA: 115.1 min
+2026-02-20 09:52:24,102 - INFO - Successfully obtained new bearer token
+2026-02-20 09:53:30,007 - INFO - Saved 12917 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 09:53:30,009 - INFO - Progress: 4000/43358 (9.2%) | Success: 3931 | Failed: 69 | Rate: 5.9/sec | ETA: 111.1 min
+2026-02-20 09:54:39,809 - INFO - Saved 12997 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 09:54:39,811 - INFO - Progress: 4500/43358 (10.4%) | Success: 4431 | Failed: 69 | Rate: 6.0/sec | ETA: 107.5 min
+2026-02-20 09:55:48,244 - INFO - Saved 13065 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 09:55:48,246 - INFO - Progress: 5000/43358 (11.5%) | Success: 4931 | Failed: 69 | Rate: 6.1/sec | ETA: 104.3 min
+2026-02-20 09:56:56,354 - INFO - Saved 13182 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 09:56:56,357 - INFO - Progress: 5500/43358 (12.7%) | Success: 5431 | Failed: 69 | Rate: 6.2/sec | ETA: 101.4 min
+2026-02-20 09:57:26,215 - INFO - Successfully obtained new bearer token
+2026-02-20 09:58:05,927 - INFO - Saved 13361 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 09:58:05,928 - INFO - Progress: 6000/43358 (13.8%) | Success: 5931 | Failed: 69 | Rate: 6.3/sec | ETA: 98.9 min
+2026-02-20 09:59:15,645 - INFO - Saved 13465 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 09:59:15,646 - INFO - Progress: 6500/43358 (15.0%) | Success: 6431 | Failed: 69 | Rate: 6.4/sec | ETA: 96.7 min
+2026-02-20 10:00:21,784 - INFO - Saved 13567 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 10:00:21,786 - INFO - Progress: 7000/43358 (16.1%) | Success: 6931 | Failed: 69 | Rate: 6.4/sec | ETA: 94.3 min
+2026-02-20 10:01:30,125 - INFO - Saved 13701 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 10:01:30,127 - INFO - Progress: 7500/43358 (17.3%) | Success: 7431 | Failed: 69 | Rate: 6.5/sec | ETA: 92.2 min
+2026-02-20 10:02:27,008 - INFO - Successfully obtained new bearer token
+2026-02-20 10:02:38,223 - INFO - Saved 13825 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 10:02:38,225 - INFO - Progress: 8000/43358 (18.5%) | Success: 7931 | Failed: 69 | Rate: 6.5/sec | ETA: 90.3 min
+2026-02-20 10:03:45,293 - INFO - Saved 13884 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 10:03:45,295 - INFO - Progress: 8500/43358 (19.6%) | Success: 8431 | Failed: 69 | Rate: 6.6/sec | ETA: 88.3 min
+2026-02-20 10:04:53,583 - INFO - Saved 13940 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 10:04:53,585 - INFO - Progress: 9000/43358 (20.8%) | Success: 8931 | Failed: 69 | Rate: 6.6/sec | ETA: 86.6 min
+2026-02-20 10:06:07,577 - INFO - Saved 14028 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 10:06:07,579 - INFO - Progress: 9500/43358 (21.9%) | Success: 9431 | Failed: 69 | Rate: 6.6/sec | ETA: 85.2 min
+2026-02-20 10:07:36,509 - INFO - Saved 14081 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 10:07:36,511 - INFO - Progress: 10000/43358 (23.1%) | Success: 9931 | Failed: 69 | Rate: 6.6/sec | ETA: 84.7 min
+2026-02-20 10:07:36,927 - INFO - Successfully obtained new bearer token
+2026-02-20 10:08:54,592 - INFO - Saved 14157 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 10:08:54,594 - INFO - Progress: 10500/43358 (24.2%) | Success: 10431 | Failed: 69 | Rate: 6.6/sec | ETA: 83.5 min
+2026-02-20 10:10:02,959 - INFO - Saved 14211 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 10:10:02,961 - INFO - Progress: 11000/43358 (25.4%) | Success: 10931 | Failed: 69 | Rate: 6.6/sec | ETA: 81.9 min
+2026-02-20 10:11:11,836 - INFO - Saved 14287 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 10:11:11,837 - INFO - Progress: 11500/43358 (26.5%) | Success: 11431 | Failed: 69 | Rate: 6.6/sec | ETA: 80.3 min
+2026-02-20 10:12:21,667 - INFO - Saved 14346 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 10:12:21,668 - INFO - Progress: 12000/43358 (27.7%) | Success: 11931 | Failed: 69 | Rate: 6.6/sec | ETA: 78.8 min
+2026-02-20 10:12:38,729 - INFO - Successfully obtained new bearer token
+2026-02-20 10:13:27,411 - INFO - Saved 14410 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 10:13:27,413 - INFO - Progress: 12500/43358 (28.8%) | Success: 12431 | Failed: 69 | Rate: 6.7/sec | ETA: 77.1 min
+2026-02-20 10:14:35,420 - INFO - Saved 14449 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 10:14:35,422 - INFO - Progress: 13000/43358 (30.0%) | Success: 12931 | Failed: 69 | Rate: 6.7/sec | ETA: 75.6 min
+2026-02-20 10:15:43,146 - INFO - Saved 14493 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 10:15:43,149 - INFO - Progress: 13500/43358 (31.1%) | Success: 13431 | Failed: 69 | Rate: 6.7/sec | ETA: 74.1 min
+2026-02-20 10:16:50,537 - INFO - Saved 14521 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 10:16:50,538 - INFO - Progress: 14000/43358 (32.3%) | Success: 13931 | Failed: 69 | Rate: 6.7/sec | ETA: 72.6 min
+2026-02-20 10:17:39,168 - INFO - Successfully obtained new bearer token
+2026-02-20 10:17:59,960 - INFO - Saved 14598 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 10:17:59,960 - INFO - Progress: 14500/43358 (33.4%) | Success: 14431 | Failed: 69 | Rate: 6.8/sec | ETA: 71.2 min
+2026-02-20 10:19:05,110 - INFO - Saved 14696 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 10:19:05,111 - INFO - Progress: 15000/43358 (34.6%) | Success: 14931 | Failed: 69 | Rate: 6.8/sec | ETA: 69.7 min
+2026-02-20 10:20:10,019 - INFO - Saved 14798 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 10:20:10,020 - INFO - Progress: 15500/43358 (35.7%) | Success: 15431 | Failed: 69 | Rate: 6.8/sec | ETA: 68.2 min
+2026-02-20 10:21:19,178 - INFO - Saved 14881 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 10:21:19,180 - INFO - Progress: 16000/43358 (36.9%) | Success: 15931 | Failed: 69 | Rate: 6.8/sec | ETA: 66.9 min
+2026-02-20 10:22:23,981 - INFO - Saved 14975 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 10:22:23,983 - INFO - Progress: 16500/43358 (38.1%) | Success: 16431 | Failed: 69 | Rate: 6.8/sec | ETA: 65.4 min
+2026-02-20 10:22:39,842 - INFO - Successfully obtained new bearer token
+2026-02-20 10:23:29,434 - INFO - Saved 15055 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 10:23:29,435 - INFO - Progress: 17000/43358 (39.2%) | Success: 16931 | Failed: 69 | Rate: 6.9/sec | ETA: 64.0 min
+2026-02-20 10:24:49,865 - INFO - Saved 15099 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 10:24:49,868 - INFO - Progress: 17500/43358 (40.4%) | Success: 17431 | Failed: 69 | Rate: 6.8/sec | ETA: 63.0 min
+2026-02-20 10:26:01,106 - INFO - Saved 15150 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 10:26:01,108 - INFO - Progress: 18000/43358 (41.5%) | Success: 17931 | Failed: 69 | Rate: 6.8/sec | ETA: 61.7 min
+2026-02-20 10:27:12,080 - INFO - Saved 15191 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 10:27:12,081 - INFO - Progress: 18500/43358 (42.7%) | Success: 18431 | Failed: 69 | Rate: 6.9/sec | ETA: 60.5 min
+2026-02-20 10:27:41,105 - INFO - Successfully obtained new bearer token
+2026-02-20 10:28:29,520 - INFO - Saved 15245 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 10:28:29,522 - INFO - Progress: 19000/43358 (43.8%) | Success: 18931 | Failed: 69 | Rate: 6.8/sec | ETA: 59.3 min
+2026-02-20 10:29:35,637 - INFO - Saved 15298 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 10:29:35,639 - INFO - Progress: 19500/43358 (45.0%) | Success: 19431 | Failed: 69 | Rate: 6.9/sec | ETA: 58.0 min
+2026-02-20 10:30:47,742 - INFO - Saved 15346 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 10:30:47,745 - INFO - Progress: 20000/43358 (46.1%) | Success: 19931 | Failed: 69 | Rate: 6.9/sec | ETA: 56.7 min
+2026-02-20 10:31:58,468 - INFO - Saved 15395 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 10:31:58,470 - INFO - Progress: 20500/43358 (47.3%) | Success: 20431 | Failed: 69 | Rate: 6.9/sec | ETA: 55.5 min
+2026-02-20 10:32:43,601 - INFO - Successfully obtained new bearer token
+2026-02-20 10:33:21,819 - INFO - Saved 15442 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 10:33:21,821 - INFO - Progress: 21000/43358 (48.4%) | Success: 20931 | Failed: 69 | Rate: 6.8/sec | ETA: 54.5 min
+2026-02-20 10:34:38,633 - INFO - Saved 15523 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 10:34:38,635 - INFO - Progress: 21500/43358 (49.6%) | Success: 21431 | Failed: 69 | Rate: 6.8/sec | ETA: 53.3 min
+2026-02-20 10:35:53,171 - INFO - Saved 15580 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 10:35:53,175 - INFO - Progress: 22000/43358 (50.7%) | Success: 21931 | Failed: 69 | Rate: 6.8/sec | ETA: 52.1 min
+2026-02-20 10:37:12,259 - INFO - Saved 15622 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 10:37:12,261 - INFO - Progress: 22500/43358 (51.9%) | Success: 22431 | Failed: 69 | Rate: 6.8/sec | ETA: 51.0 min
+2026-02-20 10:37:44,931 - INFO - Successfully obtained new bearer token
+2026-02-20 10:38:34,377 - INFO - Saved 15679 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 10:38:34,379 - INFO - Progress: 23000/43358 (53.0%) | Success: 22931 | Failed: 69 | Rate: 6.8/sec | ETA: 49.9 min
+2026-02-20 10:39:52,319 - INFO - Saved 15727 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 10:39:52,321 - INFO - Progress: 23500/43358 (54.2%) | Success: 23431 | Failed: 69 | Rate: 6.8/sec | ETA: 48.7 min
+2026-02-20 10:41:03,886 - INFO - Saved 15761 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 10:41:03,888 - INFO - Progress: 24000/43358 (55.4%) | Success: 23931 | Failed: 69 | Rate: 6.8/sec | ETA: 47.5 min
+2026-02-20 10:42:32,737 - INFO - Saved 15834 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 10:42:32,740 - INFO - Progress: 24500/43358 (56.5%) | Success: 24431 | Failed: 69 | Rate: 6.8/sec | ETA: 46.4 min
+2026-02-20 10:42:45,498 - INFO - Successfully obtained new bearer token
+2026-02-20 10:43:40,916 - INFO - Saved 15916 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 10:43:40,918 - INFO - Progress: 25000/43358 (57.7%) | Success: 24931 | Failed: 69 | Rate: 6.8/sec | ETA: 45.1 min
+2026-02-20 10:44:55,568 - INFO - Saved 16001 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 10:44:55,570 - INFO - Progress: 25500/43358 (58.8%) | Success: 25431 | Failed: 69 | Rate: 6.8/sec | ETA: 43.9 min
+2026-02-20 10:46:09,533 - INFO - Saved 16058 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 10:46:09,535 - INFO - Progress: 26000/43358 (60.0%) | Success: 25931 | Failed: 69 | Rate: 6.8/sec | ETA: 42.7 min
+2026-02-20 10:47:16,966 - INFO - Saved 16117 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 10:47:16,967 - INFO - Progress: 26500/43358 (61.1%) | Success: 26431 | Failed: 69 | Rate: 6.8/sec | ETA: 41.4 min
+2026-02-20 10:47:46,231 - INFO - Successfully obtained new bearer token
+2026-02-20 10:48:02,063 - INFO - Successfully obtained new bearer token
+2026-02-20 10:49:24,041 - INFO - Saved 16184 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 10:49:24,044 - INFO - Progress: 27000/43358 (62.3%) | Success: 26931 | Failed: 69 | Rate: 6.7/sec | ETA: 40.7 min
+2026-02-20 10:50:43,253 - INFO - Saved 16253 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 10:50:43,255 - INFO - Progress: 27500/43358 (63.4%) | Success: 27431 | Failed: 69 | Rate: 6.7/sec | ETA: 39.5 min
+2026-02-20 10:52:05,173 - INFO - Saved 16344 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 10:52:05,175 - INFO - Progress: 28000/43358 (64.6%) | Success: 27931 | Failed: 69 | Rate: 6.7/sec | ETA: 38.3 min
+2026-02-20 10:53:03,563 - INFO - Successfully obtained new bearer token
+2026-02-20 10:53:28,501 - INFO - Saved 16386 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 10:53:28,504 - INFO - Progress: 28500/43358 (65.7%) | Success: 28431 | Failed: 69 | Rate: 6.7/sec | ETA: 37.2 min
+2026-02-20 10:54:37,657 - INFO - Saved 16439 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 10:54:37,660 - INFO - Progress: 29000/43358 (66.9%) | Success: 28931 | Failed: 69 | Rate: 6.7/sec | ETA: 35.9 min
+2026-02-20 10:56:06,196 - INFO - Saved 16489 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 10:56:06,197 - INFO - Progress: 29500/43358 (68.0%) | Success: 29431 | Failed: 69 | Rate: 6.7/sec | ETA: 34.7 min
+2026-02-20 10:57:43,925 - INFO - Saved 16551 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 10:57:43,927 - INFO - Progress: 30000/43358 (69.2%) | Success: 29931 | Failed: 69 | Rate: 6.6/sec | ETA: 33.6 min
+2026-02-20 10:58:18,276 - INFO - Successfully obtained new bearer token
+2026-02-20 10:58:26,218 - INFO - Successfully obtained new bearer token
+2026-02-20 11:00:04,104 - INFO - Saved 16592 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 11:00:04,105 - INFO - Progress: 30500/43358 (70.3%) | Success: 30427 | Failed: 73 | Rate: 6.5/sec | ETA: 32.8 min
+2026-02-20 11:03:42,422 - INFO - Saved 16630 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 11:03:42,426 - INFO - Progress: 31000/43358 (71.5%) | Success: 30917 | Failed: 83 | Rate: 6.3/sec | ETA: 32.5 min
+2026-02-20 11:03:43,517 - INFO - Successfully obtained new bearer token
+2026-02-20 11:05:38,879 - INFO - Saved 16660 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 11:05:38,882 - INFO - Progress: 31500/43358 (72.7%) | Success: 31417 | Failed: 83 | Rate: 6.3/sec | ETA: 31.4 min
+2026-02-20 11:07:12,385 - INFO - Saved 16698 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 11:07:12,387 - INFO - Progress: 32000/43358 (73.8%) | Success: 31917 | Failed: 83 | Rate: 6.3/sec | ETA: 30.2 min
+2026-02-20 11:08:24,036 - INFO - Saved 16794 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 11:08:24,038 - INFO - Progress: 32500/43358 (75.0%) | Success: 32417 | Failed: 83 | Rate: 6.3/sec | ETA: 28.8 min
+2026-02-20 11:08:44,701 - INFO - Successfully obtained new bearer token
+2026-02-20 11:09:34,874 - INFO - Saved 16866 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 11:09:34,876 - INFO - Progress: 33000/43358 (76.1%) | Success: 32917 | Failed: 83 | Rate: 6.3/sec | ETA: 27.4 min
+2026-02-20 11:10:42,412 - INFO - Saved 16952 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 11:10:42,414 - INFO - Progress: 33500/43358 (77.3%) | Success: 33417 | Failed: 83 | Rate: 6.3/sec | ETA: 26.0 min
+2026-02-20 11:11:47,354 - INFO - Saved 17023 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 11:11:47,356 - INFO - Progress: 34000/43358 (78.4%) | Success: 33917 | Failed: 83 | Rate: 6.3/sec | ETA: 24.7 min
+2026-02-20 11:12:53,281 - INFO - Saved 17130 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 11:12:53,283 - INFO - Progress: 34500/43358 (79.6%) | Success: 34417 | Failed: 83 | Rate: 6.3/sec | ETA: 23.3 min
+2026-02-20 11:13:46,246 - INFO - Successfully obtained new bearer token
+2026-02-20 11:14:03,783 - INFO - Saved 17201 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 11:14:03,785 - INFO - Progress: 35000/43358 (80.7%) | Success: 34917 | Failed: 83 | Rate: 6.4/sec | ETA: 21.9 min
+2026-02-20 11:15:11,783 - INFO - Saved 17296 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 11:15:11,785 - INFO - Progress: 35500/43358 (81.9%) | Success: 35417 | Failed: 83 | Rate: 6.4/sec | ETA: 20.6 min
+2026-02-20 11:16:55,954 - INFO - Saved 17374 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 11:16:55,957 - INFO - Progress: 36000/43358 (83.0%) | Success: 35917 | Failed: 83 | Rate: 6.3/sec | ETA: 19.4 min
+2026-02-20 11:18:12,144 - INFO - Saved 17451 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 11:18:12,146 - INFO - Progress: 36500/43358 (84.2%) | Success: 36417 | Failed: 83 | Rate: 6.3/sec | ETA: 18.0 min
+2026-02-20 11:18:47,108 - INFO - Successfully obtained new bearer token
+2026-02-20 11:19:27,403 - INFO - Saved 17542 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 11:19:27,405 - INFO - Progress: 37000/43358 (85.3%) | Success: 36917 | Failed: 83 | Rate: 6.3/sec | ETA: 16.7 min
+2026-02-20 11:20:32,810 - INFO - Saved 17639 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 11:20:32,812 - INFO - Progress: 37500/43358 (86.5%) | Success: 37417 | Failed: 83 | Rate: 6.4/sec | ETA: 15.4 min
+2026-02-20 11:21:37,193 - INFO - Saved 17729 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 11:21:37,195 - INFO - Progress: 38000/43358 (87.6%) | Success: 37917 | Failed: 83 | Rate: 6.4/sec | ETA: 14.0 min
+2026-02-20 11:22:45,368 - INFO - Saved 17796 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 11:22:45,370 - INFO - Progress: 38500/43358 (88.8%) | Success: 38417 | Failed: 83 | Rate: 6.4/sec | ETA: 12.7 min
+2026-02-20 11:23:48,990 - INFO - Saved 17866 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 11:23:48,993 - INFO - Progress: 39000/43358 (89.9%) | Success: 38917 | Failed: 83 | Rate: 6.4/sec | ETA: 11.4 min
+2026-02-20 11:23:49,345 - INFO - Successfully obtained new bearer token
+2026-02-20 11:24:55,223 - INFO - Saved 17936 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 11:24:55,225 - INFO - Progress: 39500/43358 (91.1%) | Success: 39417 | Failed: 83 | Rate: 6.4/sec | ETA: 10.0 min
+2026-02-20 11:26:00,561 - INFO - Saved 17990 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 11:26:00,563 - INFO - Progress: 40000/43358 (92.3%) | Success: 39917 | Failed: 83 | Rate: 6.4/sec | ETA: 8.7 min
+2026-02-20 11:27:06,272 - INFO - Saved 18030 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 11:27:06,274 - INFO - Progress: 40500/43358 (93.4%) | Success: 40417 | Failed: 83 | Rate: 6.4/sec | ETA: 7.4 min
+2026-02-20 11:28:12,486 - INFO - Saved 18061 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 11:28:12,488 - INFO - Progress: 41000/43358 (94.6%) | Success: 40917 | Failed: 83 | Rate: 6.4/sec | ETA: 6.1 min
+2026-02-20 11:28:50,492 - INFO - Successfully obtained new bearer token
+2026-02-20 11:29:16,390 - INFO - Saved 18173 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 11:29:16,392 - INFO - Progress: 41500/43358 (95.7%) | Success: 41417 | Failed: 83 | Rate: 6.5/sec | ETA: 4.8 min
+2026-02-20 11:30:22,533 - INFO - Saved 18246 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 11:30:22,535 - INFO - Progress: 42000/43358 (96.9%) | Success: 41917 | Failed: 83 | Rate: 6.5/sec | ETA: 3.5 min
+2026-02-20 11:31:29,338 - INFO - Saved 18318 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 11:31:29,340 - INFO - Progress: 42500/43358 (98.0%) | Success: 42417 | Failed: 83 | Rate: 6.5/sec | ETA: 2.2 min
+2026-02-20 11:32:32,923 - INFO - Saved 18412 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 11:32:32,925 - INFO - Progress: 43000/43358 (99.2%) | Success: 42917 | Failed: 83 | Rate: 6.5/sec | ETA: 0.9 min
+2026-02-20 11:33:19,274 - INFO - Saved 18451 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 11:33:19,275 - INFO - Progress: 43358/43358 (100.0%) | Success: 43275 | Failed: 83 | Rate: 6.5/sec | ETA: 0.0 min
+2026-02-20 11:33:20,870 - INFO - Saved 18451 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+2026-02-20 11:33:22,180 - INFO - Saved 18451 unique vehicle models to c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\unique_vehicle_models.xlsx
+2026-02-20 11:33:22,328 - INFO - 
+================================================================================
+                        VEHICLE EXTRACTION AUDIT SUMMARY
+================================================================================
+Extraction Date/Time: 2026-02-20 11:33:22
+Total Processing Time: 111.2 minutes
+
+INPUT STATISTICS:
+  - Total Registration Numbers in Input File: 138358
+
+PROCESSING STATISTICS:
+  - Total Processed: 43358
+  - Successful Extractions: 43275
+  - Failed Extractions: 83
+  - Success Rate: 99.81%
+  - Processing Rate: 6.5 records/second
+
+OUTPUT STATISTICS:
+  - Unique Vehicle Models Saved: 18451
+
+FILES GENERATED:
+  - Vehicle Details: c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+  - Unique Models: c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\unique_vehicle_models.xlsx
+  - Processed Registrations: c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\processed_registrations.txt
+  - Failed Registrations: c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\failed_registrations.txt
+  - Audit Log: c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_extraction_audit.log
+================================================================================
+
+2026-02-20 11:33:22,329 - INFO - ============================================================
+2026-02-20 11:33:22,329 - INFO - VEHICLE DETAILS EXTRACTION COMPLETE
+2026-02-20 11:33:22,329 - INFO - Total time: 111.2 minutes
+2026-02-20 11:33:22,330 - INFO - ============================================================

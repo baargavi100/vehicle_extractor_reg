@@ -1,0 +1,27 @@
+
+================================================================================
+                        VEHICLE EXTRACTION AUDIT SUMMARY
+================================================================================
+Extraction Date/Time: 2026-02-20 11:33:22
+Total Processing Time: 111.2 minutes
+
+INPUT STATISTICS:
+  - Total Registration Numbers in Input File: 138358
+
+PROCESSING STATISTICS:
+  - Total Processed: 43358
+  - Successful Extractions: 43275
+  - Failed Extractions: 83
+  - Success Rate: 99.81%
+  - Processing Rate: 6.5 records/second
+
+OUTPUT STATISTICS:
+  - Unique Vehicle Models Saved: 18451
+
+FILES GENERATED:
+  - Vehicle Details: c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_details.xlsx
+  - Unique Models: c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\unique_vehicle_models.xlsx
+  - Processed Registrations: c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\processed_registrations.txt
+  - Failed Registrations: c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\failed_registrations.txt
+  - Audit Log: c:\Users\Lenovo\Downloads\vehicle_details.extractor\881bb4ce46aa76ecb1f95a848505a874-111ffc564a22bc64d8dd16c0226dcf06d0d03941\vehicle_extraction_audit.log
+================================================================================
